@@ -189,4 +189,5 @@ exit_btn = tk.Button(
 
 exit_btn.grid(row=0,column=1,padx=10)
 
-window.mainloop()
+def main():
+    window.mainloop()
